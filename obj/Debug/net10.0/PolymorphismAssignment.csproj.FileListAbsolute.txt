@@ -1,0 +1,15 @@
+/Users/kaisalkaid/Downloads/PolymorphismAssignment/bin/Debug/net10.0/PolymorphismAssignment
+/Users/kaisalkaid/Downloads/PolymorphismAssignment/bin/Debug/net10.0/PolymorphismAssignment.deps.json
+/Users/kaisalkaid/Downloads/PolymorphismAssignment/bin/Debug/net10.0/PolymorphismAssignment.runtimeconfig.json
+/Users/kaisalkaid/Downloads/PolymorphismAssignment/bin/Debug/net10.0/PolymorphismAssignment.dll
+/Users/kaisalkaid/Downloads/PolymorphismAssignment/bin/Debug/net10.0/PolymorphismAssignment.pdb
+/Users/kaisalkaid/Downloads/PolymorphismAssignment/obj/Debug/net10.0/PolymorphismAssignment.GeneratedMSBuildEditorConfig.editorconfig
+/Users/kaisalkaid/Downloads/PolymorphismAssignment/obj/Debug/net10.0/PolymorphismAssignment.AssemblyInfoInputs.cache
+/Users/kaisalkaid/Downloads/PolymorphismAssignment/obj/Debug/net10.0/PolymorphismAssignment.AssemblyInfo.cs
+/Users/kaisalkaid/Downloads/PolymorphismAssignment/obj/Debug/net10.0/PolymorphismAssignment.csproj.CoreCompileInputs.cache
+/Users/kaisalkaid/Downloads/PolymorphismAssignment/obj/Debug/net10.0/PolymorphismAssignment.sourcelink.json
+/Users/kaisalkaid/Downloads/PolymorphismAssignment/obj/Debug/net10.0/PolymorphismAssignment.dll
+/Users/kaisalkaid/Downloads/PolymorphismAssignment/obj/Debug/net10.0/refint/PolymorphismAssignment.dll
+/Users/kaisalkaid/Downloads/PolymorphismAssignment/obj/Debug/net10.0/PolymorphismAssignment.pdb
+/Users/kaisalkaid/Downloads/PolymorphismAssignment/obj/Debug/net10.0/PolymorphismAssignment.genruntimeconfig.cache
+/Users/kaisalkaid/Downloads/PolymorphismAssignment/obj/Debug/net10.0/ref/PolymorphismAssignment.dll
